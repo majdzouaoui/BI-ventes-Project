@@ -207,7 +207,7 @@ SELECT COUNT(*) FROM fact_sales;
 ### Étape 6 — Phase ML (optionnel)
 
 ```bash
-
+executer le fichier r dans rstudio
 ```
 
 ---
